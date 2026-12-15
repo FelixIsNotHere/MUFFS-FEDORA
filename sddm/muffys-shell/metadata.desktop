@@ -1,0 +1,15 @@
+[SddmGreeterTheme]
+Name=Muffys Shell
+Description=Material 3 login screen of Muffys Shell: your wallpaper and its colors
+Author=FelixIsNotHere
+Copyright=(c) 2026 FelixIsNotHere, MIT
+License=MIT
+Type=sddm-theme
+Version=1.0
+Website=https://github.com/FelixIsNotHere/MUFFS-FEDORA
+MainScript=Main.qml
+ConfigFile=theme.conf
+TranslationsDirectory=translations
+Theme-Id=muffys-shell
+Theme-API=2.0
+QtVersion=6
